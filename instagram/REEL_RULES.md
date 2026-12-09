@@ -1,4 +1,5 @@
 # Reel rules (Ed, 2026-12-09, he must never have to repeat these)
+0. FULL VOICE BY ED in every reel (Ed 2026-12-09). Build with skill voice-led-reel-build. Ed reads the script, you time the scenes to his words.
 Law 1 of the project applies to the process: Ed's attention is the bottleneck. Check every rule yourself before sending.
 1. Stranger test: viewer has zero context. Hook in 3 s says who/what/why.
 2. One idea per scene. The law name is the biggest thing on screen (200 px+, bold). Explanation below in 90 px+ text.
