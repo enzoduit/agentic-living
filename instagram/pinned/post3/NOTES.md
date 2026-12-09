@@ -8,3 +8,6 @@ Unverified: real-phone look; Instagram UI overlay on the footer.
 Rule (Ed): write for a stranger with zero context. Hook says who/what/why in 4 s; each law has big title "law N of 3", plain-language lines at 72 px, one picture per law; Seneca alone, big.
 three-laws-v7.mp4 (31.8 s), build laws7.py (run from v2/), cover laws-cover-v5-1080x1920.png.
 Weak: Law 3 sea picture small/faint. Unverified: real phone, Instagram UI overlay.
+
+# v8 (2026-12-09 05:30, after Ed: the value/curiosity is "3 laws to thrive in a world where agents do the work")
+Only the hook captions changed: "AI agents will do most of your work." 0-1.9 s, then "Three laws to thrive in that world." from 2.1 s. three-laws-v8.mp4 (31.8 s), build laws8.py + run8.py (reuses v7 window frames), cover laws-cover-v6-1080x1920.png ("3 laws to thrive when AI agents do the work.").
