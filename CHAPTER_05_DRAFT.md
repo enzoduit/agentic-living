@@ -94,6 +94,8 @@ This is the threshold: not the ability to do the job yourself, but enough domain
 
 This principle also means something positive: the practice of nomination forces you to articulate your expertise. To brief a nomination properly, you must describe the role precisely enough for someone else to hold it. That articulation is valuable in itself. Many people discover, when they try to brief their first nomination, that they understand their own work more clearly than they did before.
 
+Staying able is part of the job. Keep one task by hand, so the skill does not fade.
+
 ---
 
 ## Your Fifth Step
