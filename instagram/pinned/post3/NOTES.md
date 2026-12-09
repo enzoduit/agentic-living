@@ -11,3 +11,6 @@ Weak: Law 3 sea picture small/faint. Unverified: real phone, Instagram UI overla
 
 # v8 (2026-12-09 05:30, after Ed: the value/curiosity is "3 laws to thrive in a world where agents do the work")
 Only the hook captions changed: "AI agents will do most of your work." 0-1.9 s, then "Three laws to thrive in that world." from 2.1 s. three-laws-v8.mp4 (31.8 s), build laws8.py + run8.py (reuses v7 window frames), cover laws-cover-v6-1080x1920.png ("3 laws to thrive when AI agents do the work.").
+
+# v9 (2026-12-09 07:00) Ed on camera
+Ed clip (11.5 s, said "281 days", whisper small) 0-10.7 s with burned captions (caps.py, 4 chunks), then v8 animation from 5.0 s (Law 1 onward), silent. three-laws-v9.mp4 37.6 s. Cover laws-cover-v7-1080x1920.png (face frame 1.6 s + cov.py). Source clip: /root/stage/v9/ed.mp4 (also media/inbound). Day 1 = 4 March 2026; site counter shows 280 on 9.12 (Ed says 281, inclusive).
