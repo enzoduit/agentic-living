@@ -3,3 +3,8 @@ three-laws-v6.mp4, 25.4 s, 1080x1920. Build: ../v2/laws6.py (copy here), run `py
 New hook 0-3.2 s: dot field doubles (16 to 512, label "agents running"), line 1 "Everything scales." complete at frame 0, line 2 "Attention does not." at 1.75 s while all dots fade except one; that dot becomes the start of the Attention ring at 3.2 s (smooth, no pop). Then "Three laws for living with AI agents.", Law 2 Friction, Law 3 Direction with Seneca 71.3, close.
 Cover: laws-cover-v4-1080x1920.png (text 168 px, checked at 187 px width). Ed sets it in Instagram: Edit reel, Cover, Add from camera roll.
 Unverified: real-phone look; Instagram UI overlay on the footer.
+
+# v7 (2026-12-09 05:05, after Ed: law 1 unclear, Seneca too small, not self-explaining)
+Rule (Ed): write for a stranger with zero context. Hook says who/what/why in 4 s; each law has big title "law N of 3", plain-language lines at 72 px, one picture per law; Seneca alone, big.
+three-laws-v7.mp4 (31.8 s), build laws7.py (run from v2/), cover laws-cover-v5-1080x1920.png.
+Weak: Law 3 sea picture small/faint. Unverified: real phone, Instagram UI overlay.
