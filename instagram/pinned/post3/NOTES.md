@@ -17,3 +17,6 @@ Ed clip (11.5 s, said "281 days", whisper small) 0-10.7 s with burned captions (
 
 # v10 (2026-12-09 07:10) after Ed: law 1 super big, friction bold, Seneca readable
 Ed clip 0-10.7 s unchanged, then full-screen animation (laws10.py, 32.6 s): Law 1 "Attention." 218 px + dot field ("Everything scales." / "Your attention does not." / "Optimize your attention, or you hit bottlenecks and exhaustion."), Law 2 "Friction." bold on dark with skills-fade picture, Law 3 "Direction." with new big boat/wind/port drawing, Seneca 106 px (grey lead-in, ink punchline), end card. three-laws-v10.mp4 43.5 s. Rules: ../../REEL_RULES.md
+
+# v11 (2026-12-09 07:40): Ed's own voice-over (voice memo 14:31) over the v10 visuals
+Ed read the whole script (Attention / Friction / Direction / Seneca / end card). Transcribed with whisper small (asr in /root/stage/asr), scenes retimed to his words (laws11.py: S2=8.4 S3=14.8 S5=20.2 S4=27.6, 33 s). Audio loudnorm -16 LUFS. three-laws-v11.mp4 43.8 s = on-camera clip 10.8 s + animation with voice. Spoken "or hit bottlenecks", on-screen "or you hit bottlenecks" (tiny diff).
