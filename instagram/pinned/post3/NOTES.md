@@ -1,0 +1,5 @@
+# Three-laws reel v6 (2026-12-09)
+three-laws-v6.mp4, 25.4 s, 1080x1920. Build: ../v2/laws6.py (copy here), run `python3 laws6.py all` from v2/.
+New hook 0-3.2 s: dot field doubles (16 to 512, label "agents running"), line 1 "Everything scales." complete at frame 0, line 2 "Attention does not." at 1.75 s while all dots fade except one; that dot becomes the start of the Attention ring at 3.2 s (smooth, no pop). Then "Three laws for living with AI agents.", Law 2 Friction, Law 3 Direction with Seneca 71.3, close.
+Cover: laws-cover-v4-1080x1920.png (text 168 px, checked at 187 px width). Ed sets it in Instagram: Edit reel, Cover, Add from camera roll.
+Unverified: real-phone look; Instagram UI overlay on the footer.
