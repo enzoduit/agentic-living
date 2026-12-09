@@ -14,3 +14,6 @@ Only the hook captions changed: "AI agents will do most of your work." 0-1.9 s, 
 
 # v9 (2026-12-09 07:00) Ed on camera
 Ed clip (11.5 s, said "281 days", whisper small) 0-10.7 s with burned captions (caps.py, 4 chunks), then v8 animation from 5.0 s (Law 1 onward), silent. three-laws-v9.mp4 37.6 s. Cover laws-cover-v7-1080x1920.png (face frame 1.6 s + cov.py). Source clip: /root/stage/v9/ed.mp4 (also media/inbound). Day 1 = 4 March 2026; site counter shows 280 on 9.12 (Ed says 281, inclusive).
+
+# v10 (2026-12-09 07:10) after Ed: law 1 super big, friction bold, Seneca readable
+Ed clip 0-10.7 s unchanged, then full-screen animation (laws10.py, 32.6 s): Law 1 "Attention." 218 px + dot field ("Everything scales." / "Your attention does not." / "Optimize your attention, or you hit bottlenecks and exhaustion."), Law 2 "Friction." bold on dark with skills-fade picture, Law 3 "Direction." with new big boat/wind/port drawing, Seneca 106 px (grey lead-in, ink punchline), end card. three-laws-v10.mp4 43.5 s. Rules: ../../REEL_RULES.md
