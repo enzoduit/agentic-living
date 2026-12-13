@@ -118,6 +118,41 @@ Machines bring the wind. You name the port. Value here = clarity, decisions, a d
 - Value: Better results from any agent, immediately.
 - Status: NEW
 
+### The quarterly lock-away (2 days, one friend) (Kit + story)
+- You get: The ritual behind Ed's OKRs: 2-3 days offline with one trusted person, only OKRs, end with a signed page. A one-page kit: agenda, questions, the signing page. Ed has done it every quarter for about eight years (start year to confirm).
+- Value: Strongest story in Direction. Anyone can copy it this quarter. Needs no agent, but the agent can prepare the pages.
+- Status: STORY EXISTS (Ed, 1 and 11 Dec transcripts); kit NEW
+
+### 10-year north star to this quarter (Template)
+- You get: One page. North star (2035 press release), then this year, then this quarter, then one number. Example: 100 people in 8 years = 3 per quarter.
+- Value: Takes the 2035 exercise one step further to action.
+- Status: NEW (from Ed's Trillion example)
+
+### OKR starter with your agent (Prompt)
+- You get: Tell your agent your objective in one story. It proposes 3-7 key results. You pick and sharpen. Ed: AI is good at framing OKRs because it knows the context.
+- Value: Result in 15 minutes, a real OKR page.
+- Status: NEW
+
+### The CFR check-in card (Card + prompt)
+- You get: Weekly or bi-weekly, 5 minutes: what is done, what holds you back, do we change anything. The agent runs it and logs it.
+- Value: Keeps OKRs alive after the planning day.
+- Status: NEW
+
+### Write it, share it, sign it (Printable)
+- You get: One-page pledge: objective, key results, name of the witness, signature line.
+- Value: Ed: probability rises with each step. Printable and shareable.
+- Status: NEW
+
+### Objectives with no end date (Template + example)
+- You get: Pick 3-7 identity objectives (who I want to be). Only the key results change each quarter. Ed's six as an example.
+- Value: A different way to set direction. Pulls for years: Ed's 'global personality' took seven years to show up.
+- Status: NEW
+
+### Team-size time machine (Story + prompt)
+- You get: Compare building something with 10 developers in 2018 against 1 person and an agent today. What would you build with the saved capacity? Ed's story: 1 developer does the work of about 10 to 40.
+- Value: Makes Law 3 concrete: when building is cheap, deciding what to build is the value.
+- Status: STORY EXISTS (Ed, June 2026 calls); details to confirm
+
 ### 2035 press release (10-year vision) (Template + prompt)
 - You get: Write the future as news dated 14 Dec 2035: headline a 12-year-old gets, dateline, summary, the dark ages before, the quote. The agent then attacks it. Amazon Working Backwards method.
 - Value: Strong in the first 10 minutes. Gives a 10-year direction in one page. Course students used it.
