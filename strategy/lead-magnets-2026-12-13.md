@@ -264,6 +264,59 @@ Hand counts from the IMC Krems final day (24 Oct 2026, about 70 students, 32 pit
 - Value: The only real study. Replaces hand counts when ready. Needs Eric's results and ethics rules.
 - Status: WAIT for QUT data
 
+## FROM THE CLASS TRANSCRIPT (24 Oct, Ed's own words and stories)
+Mined from the Pendant recording of the final day. Ed's stories only, no student names or quotes. Line numbers are in class-transcript-mining-2026-10-24.md.
+
+### Claude on your database (Story + prompt)
+- You get: Ed's client story: the IT provider told a client to let Claude loose directly on the database, the client cancelled. A second client tried it, hit the wall after two weeks, came back. Plus a 5-point data perimeter check before any AI touches production data.
+- Value: Real, current, retellable. Answers the fear that stops companies.
+- Status: NEW (Ed's own story; check client details before publishing)
+
+### Does your pricing follow your value? (3-question prompt)
+- You get: 3 questions: what is your unit of output, what does the customer gain per unit, what would they pay per unit without a subscription. 26 of 32 pitches used a flat plan.
+- Value: Quick fix founders need. Pure class insight.
+- Status: NEW
+
+### Brain or shell diagnostic (Prompt)
+- You get: 5 questions: where does the intelligence live, what happens if you remove the AI call, what improves it over time, where does the domain expertise sit.
+- Value: Ed asked this to team after team. Most could not answer.
+- Status: NEW
+
+### The first customer punch (One page + prompt)
+- You get: Where your plan hits reality, you get punched. Why demo data lies, three signs you met real customers, how to survive it. About 80 percent of teams were next in line for this.
+- Value: Very retellable. Matches the go-to-market gap.
+- Status: NEW
+
+### Before you prompt: what your agent does not know (Checklist)
+- You get: Three things you forgot to say: domain conventions, file formats, what correct looks like. From the wrong-house story where the plan format was never explained.
+- Value: Better first results from any agent.
+- Status: NEW
+
+### The 2-minute AI Act check (Prompt)
+- You get: Remove names and a shift-scheduling product fell from risk class 3 to 0. Which data do you really need, and which can be replaced. Human confirmation as a shield.
+- Value: Concrete and useful. Pairs with the data perimeter page.
+- Status: NEW (legal content, check before publishing)
+
+### First 10, first 100, first 1000 (Worksheet)
+- You get: Name your first 10 customers. If you wrote social media for the first 100, start over. Ed never accepted that answer.
+- Value: Simple worksheet. Hits the market gap.
+- Status: NEW
+
+### Your 10-year pair for your own life (Prompt)
+- You get: The 2035 vision and the leaked memo, but for your life: best case, then what must not happen. The agent interviews you on both sides.
+- Value: Personal version of a course exercise. Fits Direction.
+- Status: NEW (Ed's post-class idea)
+
+### Free public data your product is not using (Checklist)
+- You get: Example: the open company register with annual reports, free for B2B profiles. A list of 5 sources per country.
+- Value: Fast value for builders. Needs a researched list.
+- Status: NEW (research needed)
+
+### Capture your day for your agent (One page)
+- You get: Context in means quality out. Meeting notes, voice logs, whiteboards. Ed wears a recorder and gives the day to his agent.
+- Value: Ties to Ed's real daily setup.
+- Status: NEW
+
 ## THE PAPER AND BOOK: what creates value across the six steps
 The book already has six hands-on steps. Each can stand alone.
 
