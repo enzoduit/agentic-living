@@ -10,3 +10,12 @@ Law 1 of the project applies to the process: Ed's attention is the bottleneck. C
 7. Contact-sheet QA at thumbnail size before sending: overflow, wipe in progress, contrast, safe zone.
 8. Send one version with a 5-line note, not a stream of messages.
 Build: /root/stage/v10/laws10.py (full-screen HTML scenes, frame by frame), copy in post3/.
+
+## QA-Gate (Ed 2026-12-13, gilt IMMER, fuer jedes Reel)
+Kein Reel geht an Ed, bevor ein blinder Reviewer ihn bestanden hat.
+1. `python3 instagram/qa-gate/qa_pack.py <reel.mp4> <voice_and_caption.md>` baut das Paket (Frames, Meta, Sprechtext, Guidelines). Nur Reel + Sprechtext + Caption, keine Autorennotizen.
+2. Frischen Subagenten starten (`sessions_spawn`, `context:"isolated"`, `runTimeoutSeconds` >= 7200). Task: `REEL_QA_GUIDELINES.md` im Paket lesen, jedes Frame ansehen, `verdict.json` schreiben. Nichts ueber Autor, Ziel oder fruehere Versionen verraten.
+3. FAIL: kill_list und rewrite_brief umsetzen, neue Version bauen, NEUEN Reviewer mit neuem Paket (Session nie wiederverwenden). Maximal 4 Runden.
+4. PASS (alle Gates >= 8, Hook >= 9, Schnitt >= 8,5, drei Ja-Antworten): erst dann an Ed. Handoff nennt Scores, Reviewer-Zitat (Hook-Eindruck, wen er es schicken wuerde) und `verdict.json`-Pfad.
+5. Nach 4 Runden ohne PASS: Ed kurz die Top-3 kill_list nennen. Keine Reels ohne Gate schicken.
+Kriterien: Hook in 3 s, Neugier bis zum Ende, Wert fuer Fremde, Save-Grund, Share-Grund, Beleg. Datei: `instagram/qa-gate/REEL_QA_GUIDELINES.md`.
