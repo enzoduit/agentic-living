@@ -31,7 +31,7 @@ G=[
 ("OTHER PEOPLE'S REACH",[
 ("Country exclusive: best media outlet per half-marathon country","NEW, NO RECORD FOUND",
  "From Ed's message today, logic inferred by me: in every country where Ed ran at least a half marathon he is a local runner with a story. Pick the best outlet there, give it a short exclusive window. Outlet gets a story nobody else has and runs it bigger; Ed gets earned media, local credibility and citations that feed GEO.",
- "Step 1: list the countries from the Garmin archive (594 runs in 15 countries by March, half-marathon countries not yet computed). Step 2: one pilot country. Pass: one outlet publishes.","Ed 13 Dec; Garmin data in EXPERIMENT_TIMELINE_DRAFT"),
+ "Counted 13 Dec from Garmin (runs of 21.1 km or more, country by start point): 13 countries, see country-half-marathons-2026-12-13.md. Step 2: pick one pilot country. Pass: one outlet publishes.","Ed 13 Dec; Garmin data in EXPERIMENT_TIMELINE_DRAFT"),
 ("Physical copy to core Silicon Valley voices","NEW, NO RECORD FOUND",
  "From Ed's message today, logic inferred: a printed book stands out in a digital inbox, and a handful of people (e.g. Marc Andreessen, Dario Amodei, Tim Ferriss) have huge reach. Ferriss is the reference frame, Amodei is quoted in the essay. A personal note plus QR to /follow.",
  "Needs a printed edition (I only found PDF and EPUB), verified addresses, a unique link per recipient. Pass: any reply or a tagged visit. Risk: silence, so keep it to about 10 copies.","Ed 13 Dec; June plan listed Lex Fridman, Lenny Rachitsky, Ferriss later"),

@@ -49,7 +49,7 @@ Status: LIVE, DRAFT (file only), PARKED, CONCEPT, PREVIEW, PARTIAL. "NEW, NO REC
 
 ### Country exclusive: best media outlet per half-marathon country [NEW, NO RECORD FOUND]
 - Logic: From Ed's message today, logic inferred by me: in every country where Ed ran at least a half marathon he is a local runner with a story. Pick the best outlet there, give it a short exclusive window. Outlet gets a story nobody else has and runs it bigger; Ed gets earned media, local credibility and citations that feed GEO.
-- Test / next: Step 1: list the countries from the Garmin archive (594 runs in 15 countries by March, half-marathon countries not yet computed). Step 2: one pilot country. Pass: one outlet publishes.
+- Test / next: Counted 13 Dec from Garmin (runs of 21.1 km or more, country by start point): 13 countries, see country-half-marathons-2026-12-13.md. Step 2: pick one pilot country. Pass: one outlet publishes.
 - Source: Ed 13 Dec; Garmin data in EXPERIMENT_TIMELINE_DRAFT
 
 ### Physical copy to core Silicon Valley voices [NEW, NO RECORD FOUND]
