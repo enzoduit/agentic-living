@@ -1,12 +1,13 @@
-# Agentic Living: lead magnets for the paper, book and the three laws (2026-12-13)
+# Agentic Living: lead magnets for the paper, book, the three laws and the university course (2026-12-13)
 Test for every magnet: the reader's agent can use it in under 10 minutes and the reader sees a result. Then: have your agent follow us. Status words: EXISTS (in a file or the book), NEW (idea only), DRAFT.
 
-## Start with these five
+## Start with these six
 1. Attention rules for your agent. Ed uses it every day. Fastest proof.
 2. Can you still judge?. Unique. Feeds the B2B lead.
 3. Place your dot (First 10). Simple, 7-day challenge, symbol.
 4. A.G.E.N.T. self-check. Personal, shareable.
 5. The book as your coach. Turns the book into a tool.
+6. The 2035 pair (vision, then Black Mirror memo). From the course. Worked with real students.
 
 ## LAW 1 · ATTENTION: what creates value
 Everything scales except your attention. Value here = hours and focus given back.
@@ -117,10 +118,10 @@ Machines bring the wind. You name the port. Value here = clarity, decisions, a d
 - Value: Better results from any agent, immediately.
 - Status: NEW
 
-### 2035 press release (Prompt)
-- You get: Write the future as news. The agent then attacks it. Book Step 1.
-- Value: Already built. Strong in the first 10 minutes.
-- Status: EXISTS in the book
+### 2035 press release (10-year vision) (Template + prompt)
+- You get: Write the future as news dated 14 Dec 2035: headline a 12-year-old gets, dateline, summary, the dark ages before, the quote. The agent then attacks it. Amazon Working Backwards method.
+- Value: Strong in the first 10 minutes. Gives a 10-year direction in one page. Course students used it.
+- Status: EXISTS: live method page with example, plus book Step 1
 
 ### Decision log (Sheet)
 - You get: A simple log: date, decision, why, what I expect. Reviewed every Sunday.
@@ -146,6 +147,94 @@ Machines bring the wind. You name the port. Value here = clarity, decisions, a d
 - You get: A deck of cards. One per day.
 - Value: Retellable. Printable. Good for events.
 - Status: NEW
+
+## FROM THE UNIVERSITY COURSE (IMC Krems 2025 and 2026, QUT Brisbane 2026)
+Tested with real students. Each piece already has a page, a prompt or a slide. Most only need to be made personal and agent-ready.
+
+### The Leaked Memo (Black Mirror session) (Template + prompt)
+- You get: Scenario: 3 years after your launch, a journalist leaks your scandal. Pick one failure: addiction, divide, data, bias. Write a 1-page memo from CTO to CEO: the truth, then the fix. For readers: Black Mirror your own agent setup or your business.
+- Value: Second-order thinking in 30 minutes. Finds the risk before the market does. Friction and Direction in one task.
+- Status: EXISTS: live instructions page and SleepGuard example
+
+### The 2035 pair: vision, then leaked memo (Two-page kit)
+- You get: Do the 2035 press release first. Then the Black Mirror memo on the same vision. One continuous exercise, 60 minutes, two pages.
+- Value: Dream and risk together. Most retellable exercise of the course.
+- Status: NEW (combines two existing pieces)
+
+### Graveyard of Hype (Slide template)
+- You get: One slide: past promise, the reality, the root cause. Examples: Google Glass, Segway, IBM Watson Health, Second Life. Reader picks a hype from their own field.
+- Value: Trains judgment about claims. Shareable as a post.
+- Status: EXISTS as course task
+
+### Brain, not shell: the one-page spec (One page)
+- You get: Pick the one core thing that proves your idea. Do not build the microwave. Build what tells the microwave what to do.
+- Value: Stops wasted builds. Ties to Elimination.
+- Status: EXISTS: live MVP pages with example
+
+### The core feature roaster (Prompt)
+- You get: Paste your concept. The agent attacks five areas: feasibility, value, users and market, risks, vague parts.
+- Value: A free brutal reviewer. Ready-made prompt from the course.
+- Status: EXISTS in the course library
+
+### Five challenges for your first agent (Challenge + scoreboard)
+- You get: Hello World (send data to another app), Brain is Alive (it decides and routes), On the Phone, Crash Test (someone tries to break it), Turing Test (1 minute, does it feel smart).
+- Value: A 48-hour self challenge with a clear finish. Games and scoreboard pages already exist.
+- Status: EXISTS: race pages and game
+
+### Daily check-in and check-out (Prompt)
+- You get: Five questions in the morning, four in the evening. The agent runs your standup and logs the answers.
+- Value: Direction and a habit in 5 minutes a day. Also feeds the field log.
+- Status: EXISTS in the hackathon rules
+
+### The Perplexity loop kit (Kit + prompt)
+- You get: Publish, analyze, learn, rewrite, loop. How an empty domain became the most referenced page in 6 days (Ed's own experiment). Kit: the five steps, guardrails, what to measure.
+- Value: Hands the reader a working agent loop. Feeds our own AI visibility.
+- Status: EXISTS as case study. Date differs between files (pre-2026 vs March 2026), check before use
+
+### The sentences you hear about AI (Prompt + game)
+- You get: Collect 3 real sentences from your workplace (from IT, the boss, colleagues). Your agent contradicts each one with evidence. Quote game exists.
+- Value: Turns doubt into arguments. Works in teams and events.
+- Status: EXISTS: quote game page; weekend draft
+
+### Hostile takeover of your own company (Page + prompt)
+- You get: You are the startup that makes your own company obsolete in 2035. Which function still endangers you? Build the prototype that proves it.
+- Value: Strongest hook for company leaders. Doubles as the CEO weekend and a lead.
+- Status: DRAFT (noindex)
+
+### The middle is delegable, the edges are yours (Poster)
+- You get: One picture. Think, act, observe loop. Goal at one edge, responsibility at the other. Ed's course slide.
+- Value: The laws in one image. Fits the reel and the cover.
+- Status: EXISTS as course slide
+
+### The agent glossary, one page (One page)
+- You get: LLM, API key, MCP, hosting, agent, skill. Plain words and a live demo each. First change students asked for.
+- Value: Removes the day-1 wall. Quick win for beginners.
+- Status: NEW (from student feedback, top request)
+
+### Your three worries answered (One page)
+- You get: Jobs and juniors, fading skills, data security. The three worries students named most (30, 25, 23 of 70). One answer each, tied to a law.
+- Value: Meets people where they are. Aggregate numbers only, no names or quotes, no consent for publication yet.
+- Status: NEW
+
+### Pricing check: does your price follow value? (Checklist)
+- You get: 26 of 32 course pitches used a flat subscription without a link to value. Checklist: who gains what, what would they pay for the result.
+- Value: Fixes a common mistake. Fits founders and Hormozi logic.
+- Status: NEW (from course pitches, Ed's estimate by show of hands)
+
+### The first idea sheet (Sheet)
+- You get: Students said 30 to 40 minutes for ideas is too short. A prep sheet to find one idea from your own work in 20 minutes.
+- Value: Better starts. Feeds the 2035 exercise.
+- Status: NEW
+
+### AI Act and privacy, with real cases (One page)
+- You get: Short block with real cases: what is allowed, what to avoid, what to log. Students asked for it.
+- Value: Answers the legal question every company asks.
+- Status: NEW (check legal content before use)
+
+### The course in a box for lecturers (Kit)
+- You get: The facilitator deck (49 slides German, 34 English), the five activities, hackathon rules and a teaching guide.
+- Value: Lead magnet for universities and the Taiwan and Japan route. Courses take the content to students.
+- Status: EXISTS: decks and activities, needs packaging
 
 ## THE PAPER AND BOOK: what creates value across the six steps
 The book already has six hands-on steps. Each can stand alone.
@@ -213,4 +302,5 @@ The book already has six hands-on steps. Each can stand alone.
 ## Rules from the files that still apply
 - Evidence: say only what the source shows (the PNAS trial, Ed's own data).
 - Numbers like "100 founders" need checking before any public use.
+- Course material: student numbers are aggregate only from 70 anonymised reflections. No names, no quotes, no consent for publication. Handzeichen numbers are estimates.
 - Gate before scaling: 100 visitors a week, 25 agents following, 60% kept, 30% spread.

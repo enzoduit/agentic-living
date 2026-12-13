@@ -29,12 +29,32 @@ G=[
  "Machines bring the wind. You name the port. Value here = clarity, decisions, a destination.",[
 ("Place your dot (First 10)","10 minutes offline, one thing, one decision, then brief your agent. 7-day challenge.","The simplest magnet. A daily practice with a symbol.","Challenge + card","DRAFT, untested on others"),
 ("The port brief","One page. What do I want by when, what would make it wrong, what is the first move. The agent gets the brief, not the question.","Better results from any agent, immediately.","Template","NEW"),
-("2035 press release","Write the future as news. The agent then attacks it. Book Step 1.","Already built. Strong in the first 10 minutes.","Prompt","EXISTS in the book"),
+("2035 press release (10-year vision)","Write the future as news dated 14 Dec 2035: headline a 12-year-old gets, dateline, summary, the dark ages before, the quote. The agent then attacks it. Amazon Working Backwards method.","Strong in the first 10 minutes. Gives a 10-year direction in one page. Course students used it.","Template + prompt","EXISTS: live method page with example, plus book Step 1"),
 ("Decision log","A simple log: date, decision, why, what I expect. Reviewed every Sunday.","Builds the habit and the proof.","Sheet","NEW (maps to the ladders)"),
 ("Invert it","Munger prompt: what guarantees this plan fails? The agent lists it, you rank it.","Direct quality check on any plan.","Prompt","NEW"),
 ("Quarterly direction interview","The agent interviews you for 20 minutes, then writes your next-quarter port in one page.","A coach in a prompt.","Prompt","NEW"),
 ("OKR to agent briefs","Paste your OKRs. The agent turns each KR into a brief for a role.","Connects strategy with agents.","Prompt","NEW"),
 ("30 direction questions","A deck of cards. One per day.","Retellable. Printable. Good for events.","Card deck","NEW"),
+]),
+("FROM THE UNIVERSITY COURSE (IMC Krems 2025 and 2026, QUT Brisbane 2026)",
+ "Tested with real students. Each piece already has a page, a prompt or a slide. Most only need to be made personal and agent-ready.",[
+("The Leaked Memo (Black Mirror session)","Scenario: 3 years after your launch, a journalist leaks your scandal. Pick one failure: addiction, divide, data, bias. Write a 1-page memo from CTO to CEO: the truth, then the fix. For readers: Black Mirror your own agent setup or your business.","Second-order thinking in 30 minutes. Finds the risk before the market does. Friction and Direction in one task.","Template + prompt","EXISTS: live instructions page and SleepGuard example"),
+("The 2035 pair: vision, then leaked memo","Do the 2035 press release first. Then the Black Mirror memo on the same vision. One continuous exercise, 60 minutes, two pages.","Dream and risk together. Most retellable exercise of the course.","Two-page kit","NEW (combines two existing pieces)"),
+("Graveyard of Hype","One slide: past promise, the reality, the root cause. Examples: Google Glass, Segway, IBM Watson Health, Second Life. Reader picks a hype from their own field.","Trains judgment about claims. Shareable as a post.","Slide template","EXISTS as course task"),
+("Brain, not shell: the one-page spec","Pick the one core thing that proves your idea. Do not build the microwave. Build what tells the microwave what to do.","Stops wasted builds. Ties to Elimination.","One page","EXISTS: live MVP pages with example"),
+("The core feature roaster","Paste your concept. The agent attacks five areas: feasibility, value, users and market, risks, vague parts.","A free brutal reviewer. Ready-made prompt from the course.","Prompt","EXISTS in the course library"),
+("Five challenges for your first agent","Hello World (send data to another app), Brain is Alive (it decides and routes), On the Phone, Crash Test (someone tries to break it), Turing Test (1 minute, does it feel smart).","A 48-hour self challenge with a clear finish. Games and scoreboard pages already exist.","Challenge + scoreboard","EXISTS: race pages and game"),
+("Daily check-in and check-out","Five questions in the morning, four in the evening. The agent runs your standup and logs the answers.","Direction and a habit in 5 minutes a day. Also feeds the field log.","Prompt","EXISTS in the hackathon rules"),
+("The Perplexity loop kit","Publish, analyze, learn, rewrite, loop. How an empty domain became the most referenced page in 6 days (Ed's own experiment). Kit: the five steps, guardrails, what to measure.","Hands the reader a working agent loop. Feeds our own AI visibility.","Kit + prompt","EXISTS as case study. Date differs between files (pre-2026 vs March 2026), check before use"),
+("The sentences you hear about AI","Collect 3 real sentences from your workplace (from IT, the boss, colleagues). Your agent contradicts each one with evidence. Quote game exists.","Turns doubt into arguments. Works in teams and events.","Prompt + game","EXISTS: quote game page; weekend draft"),
+("Hostile takeover of your own company","You are the startup that makes your own company obsolete in 2035. Which function still endangers you? Build the prototype that proves it.","Strongest hook for company leaders. Doubles as the CEO weekend and a lead.","Page + prompt","DRAFT (noindex)"),
+("The middle is delegable, the edges are yours","One picture. Think, act, observe loop. Goal at one edge, responsibility at the other. Ed's course slide.","The laws in one image. Fits the reel and the cover.","Poster","EXISTS as course slide"),
+("The agent glossary, one page","LLM, API key, MCP, hosting, agent, skill. Plain words and a live demo each. First change students asked for.","Removes the day-1 wall. Quick win for beginners.","One page","NEW (from student feedback, top request)"),
+("Your three worries answered","Jobs and juniors, fading skills, data security. The three worries students named most (30, 25, 23 of 70). One answer each, tied to a law.","Meets people where they are. Aggregate numbers only, no names or quotes, no consent for publication yet.","One page","NEW"),
+("Pricing check: does your price follow value?","26 of 32 course pitches used a flat subscription without a link to value. Checklist: who gains what, what would they pay for the result.","Fixes a common mistake. Fits founders and Hormozi logic.","Checklist","NEW (from course pitches, Ed's estimate by show of hands)"),
+("The first idea sheet","Students said 30 to 40 minutes for ideas is too short. A prep sheet to find one idea from your own work in 20 minutes.","Better starts. Feeds the 2035 exercise.","Sheet","NEW"),
+("AI Act and privacy, with real cases","Short block with real cases: what is allowed, what to avoid, what to log. Students asked for it.","Answers the legal question every company asks.","One page","NEW (check legal content before use)"),
+("The course in a box for lecturers","The facilitator deck (49 slides German, 34 English), the five activities, hackathon rules and a teaching guide.","Lead magnet for universities and the Taiwan and Japan route. Courses take the content to students.","Kit","EXISTS: decks and activities, needs packaging"),
 ]),
 ("THE PAPER AND BOOK: what creates value across the six steps",
  "The book already has six hands-on steps. Each can stand alone.",[
@@ -58,6 +78,7 @@ RANK=[
 ("3","Place your dot (First 10)","Simple, 7-day challenge, symbol."),
 ("4","A.G.E.N.T. self-check","Personal, shareable."),
 ("5","The book as your coach","Turns the book into a tool."),
+("6","The 2035 pair (vision, then Black Mirror memo)","From the course. Worked with real students."),
 ]
 def e(s): return html.escape(s)
 h='''<!doctype html><html><head><meta charset=utf-8><style>
@@ -80,10 +101,10 @@ h1{font-size:76px;line-height:1;font-weight:700}.dot{color:#D64E12}
 .v{font-size:26px;line-height:1.2;margin-top:6px}.v b,.st b{font-family:M;font-size:16px;font-weight:500;color:#6b665d;letter-spacing:.05em}
 .st{font-family:M;font-size:16px;color:#6b665d;margin-top:6px}
 </style></head><body>
-<h1>Lead magnets<span class=dot>.</span></h1><div class=sub>AGENTIC LIVING · PAPER, BOOK AND THE THREE LAWS · 13 DEC 2026</div>
+<h1>Lead magnets<span class=dot>.</span></h1><div class=sub>AGENTIC LIVING · PAPER, BOOK, THREE LAWS, UNIVERSITY COURSE · 13 DEC 2026</div>
 <div class=rule><b>The test for every magnet:</b> the reader's agent can use it in under 10 minutes and the reader sees a result. Then the page says: have your agent follow us.</div>
-<div class=g>START WITH THESE FIVE (cheapest test first)</div>'''
-md='# Agentic Living: lead magnets for the paper, book and the three laws (2026-12-13)\nTest for every magnet: the reader\'s agent can use it in under 10 minutes and the reader sees a result. Then: have your agent follow us. Status words: EXISTS (in a file or the book), NEW (idea only), DRAFT.\n\n## Start with these five\n'
+<div class=g>START WITH THESE SIX (cheapest test first)</div>'''
+md='# Agentic Living: lead magnets for the paper, book, the three laws and the university course (2026-12-13)\nTest for every magnet: the reader\'s agent can use it in under 10 minutes and the reader sees a result. Then: have your agent follow us. Status words: EXISTS (in a file or the book), NEW (idea only), DRAFT.\n\n## Start with these six\n'
 for n,t,w in RANK:
     h+=f'<div class=rk><b>{n}</b><div><b style="color:#1C1A17;font-family:G;font-size:31px">{e(t)}.</b> {e(w)}</div></div>'
     md+=f'{n}. {t}. {w}\n'
@@ -95,7 +116,7 @@ for g,intro,items in G:
         h+=f'<div class=c><div class=top><div class=n>{e(n)}</div><div class=f>{e(f)}</div></div><div class=l>{e(l)}</div><div class=v><b>VALUE </b>{e(v)}</div><div class=st><b>STATUS </b>{e(st)}</div></div>'
         md+=f'\n### {n} ({f})\n- You get: {l}\n- Value: {v}\n- Status: {st}\n'
 h+='</body></html>'
-md+='\n## Rules from the files that still apply\n- Evidence: say only what the source shows (the PNAS trial, Ed\'s own data).\n- Numbers like "100 founders" need checking before any public use.\n- Gate before scaling: 100 visitors a week, 25 agents following, 60% kept, 30% spread.\n'
+md+='\n## Rules from the files that still apply\n- Evidence: say only what the source shows (the PNAS trial, Ed\'s own data).\n- Numbers like "100 founders" need checking before any public use.\n- Course material: student numbers are aggregate only from 70 anonymised reflections. No names, no quotes, no consent for publication. Handzeichen numbers are estimates.\n- Gate before scaling: 100 visitors a week, 25 agents following, 60% kept, 30% spread.\n'
 open('lead-magnets.html','w').write(h); open('lead-magnets-2026-12-13.md','w').write(md)
 from playwright.sync_api import sync_playwright
 with sync_playwright() as p:
