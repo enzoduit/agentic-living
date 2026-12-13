@@ -17,14 +17,14 @@ h1{font-size:110px;line-height:.95;font-weight:700;padding:0 54px}.dot{color:#D6
 <h1>30 lock-aways<span class=dot>.</span></h1>
 <div class=s>Mostly within a day's train ride. Dec 2018 to Oct 2026.</div>
 <div id=map></div>
-<div class=f><b>ALSO</b>Santa Caterina (not placed)</div>
+<div class=f><b>ALSO</b>Santa Caterina placed in Puglia (approx.)</div>
 <div class=f style="padding-top:6px"><b>REMOTE</b>3 times</div>
 <div class=m>SOURCE: ED'S LOCATION LIST · MAP © OPENSTREETMAP · DOT SIZE = TIMES · SOČA AND SÜDTIROL APPROXIMATE</div>
 <script>
 var map=L.map('map',{zoomControl:false,attributionControl:false,zoomSnap:0.05,zoomDelta:0.05,dragging:false});
-map.setView([46.9,11.7],6.0);
+map.setView([46.3,11.7],5.8);
 L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:9,className:'bw'}).addTo(map);
-var P=[["St. Gallen \u00b7 Bregenz", 47.46, 9.56, 3, "tl"], ["Klosterneuburg", 48.3053, 16.325, 5, "bottom"], ["Innsbruck", 47.2692, 11.4041, 1, "bl"], ["Kufstein", 47.5833, 12.1667, 1, "top"], ["So\u010da valley", 46.35, 13.58, 1, "bottom"], ["Z\u00fcrich \u00b7 Zollikon", 47.36, 8.56, 4, "left"], ["Zell am See", 47.325, 12.7956, 5, "right"], ["S\u00fcdtirol", 46.75, 11.25, 1, "bottom"], ["Rome", 41.9, 12.5, 1, "right"], ["Berlin", 52.52, 13.4, 1, "right"], ["Barcelona", 41.39, 2.17, 1, "top"], ["Genoa", 44.41, 8.93, 1, "left"], ["Warsaw", 52.23, 21.01, 1, "left"]];
+var P=[["St. Gallen \u00b7 Bregenz", 47.46, 9.56, 3, "tl"], ["Klosterneuburg", 48.3053, 16.325, 5, "bottom"], ["Innsbruck", 47.2692, 11.4041, 1, "bl"], ["Kufstein", 47.5833, 12.1667, 1, "top"], ["So\u010da valley", 46.35, 13.58, 1, "bottom"], ["Z\u00fcrich \u00b7 Zollikon", 47.36, 8.56, 4, "left"], ["Zell am See", 47.325, 12.7956, 5, "right"], ["S\u00fcdtirol", 46.75, 11.25, 1, "bottom"], ["Rome", 41.9, 12.5, 1, "right"], ["Berlin", 52.52, 13.4, 1, "right"], ["Barcelona", 41.39, 2.17, 1, "top"], ["Genoa", 44.41, 8.93, 1, "left"], ["Warsaw", 52.23, 21.01, 1, "left"], ["Santa Caterina", 40.14, 17.99, 1, "left"]];
 P.forEach(function(p){var r=8+p[3]*3.2;
  L.marker([p[1],p[2]],{icon:L.divIcon({className:'',html:'<div class=d style="width:'+2*r+'px;height:'+2*r+'px;line-height:'+(2*r-6)+'px;margin:-'+r+'px 0 0 -'+r+'px">'+p[3]+'</div>',iconSize:[0,0]})}).addTo(map);
  var s=p[4],ox=0,oy=0,al='';
