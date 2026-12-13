@@ -56,6 +56,14 @@ G=[
 ("AI Act and privacy, with real cases","Short block with real cases: what is allowed, what to avoid, what to log. Students asked for it.","Answers the legal question every company asks.","One page","NEW (check legal content before use)"),
 ("The course in a box for lecturers","The facilitator deck (49 slides German, 34 English), the five activities, hackathon rules and a teaching guide.","Lead magnet for universities and the Taiwan and Japan route. Courses take the content to students.","Kit","EXISTS: decks and activities, needs packaging"),
 ]),
+("COURSE IMPACT: proof that makes every magnet more believable",
+ "Hand counts from the IMC Krems final day (24 Oct 2026, about 70 students, 32 pitches). Ed's estimates in the room. Not a survey, not representative. The QUT research is still running and will replace these.",[
+("The impact video (hand counts)","7 scenes, about 60 seconds, English. Everyone showed a working prototype. About 20 to 25 of 70 want to keep building. Everyone believes more is possible. Versions: v1 to v3, an IMC logo version, a teaser.","Social proof in one clip. Fits the reel rhythm and the landing page.","Video","EXISTS (stories/uni-impact-2026-10-24). Ed to pick the final cut"),
+("What changed in 3 days: one picture","Dot grid: 70 dots. Before: about 10 planned to found a company, after: about 5 more. Before: 10 to 20 percent believed they could build something functional in that time, ex. one person with no experience.","Shows the effect at a glance. Label stays: hand counts, estimated.","Image","NEW (data exists)"),
+("The belief check (reader self-test)","The same two questions we asked the room, for the reader: Do you believe more is possible with AI than before? Could you have built something working in 3 days? Reader answers before and after the first magnet.","Turns the course effect into a personal before and after. Gives us a measurable shift.","Quiz","NEW"),
+("Course impact one-pager for universities","3 numbers, 1 picture, what a 3-day course changes, how to run it. For Taiwan, Japan and new institutions.","Sales sheet for the course route. Use QUT results when ready.","One page","NEW (update when QUT research reports)"),
+("QUT research results page","Pre and post survey plus interviews, built with Eric. Question: do people move from I cannot build software to I can build anything.","The only real study. Replaces hand counts when ready. Needs Eric's results and ethics rules.","Report page","WAIT for QUT data"),
+]),
 ("THE PAPER AND BOOK: what creates value across the six steps",
  "The book already has six hands-on steps. Each can stand alone.",[
 ("The Six Steps pack","Each step as its own prompt card with the result you get. Awareness to Translation.","The book becomes a path. Each card is a reason to come back.","Six cards","EXISTS inside the book, extract"),
