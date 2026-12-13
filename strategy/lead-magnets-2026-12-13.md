@@ -1,0 +1,216 @@
+# Agentic Living: lead magnets for the paper, book and the three laws (2026-12-13)
+Test for every magnet: the reader's agent can use it in under 10 minutes and the reader sees a result. Then: have your agent follow us. Status words: EXISTS (in a file or the book), NEW (idea only), DRAFT.
+
+## Start with these five
+1. Attention rules for your agent. Ed uses it every day. Fastest proof.
+2. Can you still judge?. Unique. Feeds the B2B lead.
+3. Place your dot (First 10). Simple, 7-day challenge, symbol.
+4. A.G.E.N.T. self-check. Personal, shareable.
+5. The book as your coach. Turns the book into a tool.
+
+## LAW 1 · ATTENTION: what creates value
+Everything scales except your attention. Value here = hours and focus given back.
+
+### Attention rules for your agent (Copy-paste file)
+- You get: One file your agent obeys. When to interrupt, when to batch, max messages a day, quiet hours, result first, max 3 decisions.
+- Value: Your agent stops wasting your day. The reader feels it within 24 hours.
+- Status: EXISTS in Ed's setup (KERNREGEL). Needs cleaning for others
+
+### The interrupt budget (Prompt)
+- You get: Three lanes: now, today, this week. The agent sorts everything into a lane and sends only lane 1 at once.
+- Value: Ends the constant ping. One decision, three lanes.
+- Status: NEW
+
+### The 30-second report format (Template)
+- You get: A template for every agent report. Result first, max 6 lines, one picture, 3 yes/no decisions at the end.
+- Value: Reports you actually read. Fixes the 14-page PDF problem.
+- Status: EXISTS as Ed's rule
+
+### 7-day attention audit (Prompt + sheet)
+- You get: The agent reads your calendar and screen time export. It returns where your hours went and the 3 things to cut.
+- Value: A mirror in 10 minutes. Read-only, so it is safe.
+- Status: NEW
+
+### Decision inbox (Prompt)
+- You get: Agent collects all open decisions into one daily list. Yes, no, or later.
+- Value: One place to decide, once a day.
+- Status: NEW
+
+### Notification kill list (One page)
+- You get: 20 items to switch off today, ranked by attention they cost.
+- Value: Quick win. Shareable.
+- Status: NEW
+
+### Your autonomy curve (Sheet + chart)
+- You get: Count messages to your agent per week. Compare with Ed's real curve: a message every 3.3 minutes in March, 96% of sessions autonomous by July.
+- Value: Real data to benchmark against. Nobody else has it.
+- Status: DATA EXISTS in the book
+
+### Attention price tag (Web page)
+- You get: Calculator: hours a week an agent can take over, what they are worth, what they cost.
+- Value: Makes the case to a boss or a partner.
+- Status: NEW
+
+### Meeting to notes in one step (Prompt)
+- You get: Agent turns a transcript into decisions, owners, dates.
+- Value: Saves an hour a day. Ed has a working skill.
+- Status: SKILL EXISTS
+
+## LAW 2 · FRICTION: what creates value
+When everything is easy, people lose the ability to judge. Value here = skills kept, body used.
+
+### Can you still judge? (Prompt)
+- You get: Monthly 10-minute quiz. Your agent asks you 5 hard questions in your own field, you answer first, then it scores you.
+- Value: Early warning against fading skill. Judging the agent's work stays possible.
+- Status: NEW (lead magnet candidate, ties to the B2B skill check)
+
+### Keep one by hand (One page)
+- You get: A card with the question: which one task stays manual this quarter? Includes a pick list per profession.
+- Value: Simple. Remembered. Spreads.
+- Status: NEW (line is in Ch. 5)
+
+### Your view first (Card)
+- You get: Habit card: write your answer before you ask the AI. 3 lines of template.
+- Value: Stops the silent hand-over of thinking.
+- Status: EXISTS as habit
+
+### The friction menu (Poster)
+- You get: 20 chosen frictions (run, hike, write by hand, cold, cook, carry) with time, effort, and what each trains.
+- Value: Practical, visual, personal. Photos from Ed's runs.
+- Status: NEW
+
+### The break calculator (Web page)
+- You get: More intense work needs longer breaks. Enter your hours of deep work, get a break plan.
+- Value: Ed's rule from Ch. 6 as a tool.
+- Status: NEW
+
+### Output review checklist (Checklist)
+- You get: 5 questions to judge anything an agent hands you, even outside your field.
+- Value: Directly useful on day 1. Needs the judgment skill.
+- Status: NEW
+
+### The deskilling study, one page (One page)
+- You get: What the 2025 PNAS trial found with pupils, in plain words, and what to do.
+- Value: Credible. Source named. Do not claim more than it shows.
+- Status: SOURCE EXISTS (Bastani et al. 2025)
+
+### Friction Club host kit (PDF)
+- You get: How to start a Saturday dot in your city. Route, welcome line, after-coffee rule.
+- Value: Turns readers into hosts. This is the community.
+- Status: DRAFT in club/
+
+### Trail day for a team (PDF)
+- You get: One page: plan a day of chosen friction for your team. Agenda, route, debrief questions.
+- Value: Doubles as the company lead.
+- Status: NEW
+
+## LAW 3 · DIRECTION: what creates value
+Machines bring the wind. You name the port. Value here = clarity, decisions, a destination.
+
+### Place your dot (First 10) (Challenge + card)
+- You get: 10 minutes offline, one thing, one decision, then brief your agent. 7-day challenge.
+- Value: The simplest magnet. A daily practice with a symbol.
+- Status: DRAFT, untested on others
+
+### The port brief (Template)
+- You get: One page. What do I want by when, what would make it wrong, what is the first move. The agent gets the brief, not the question.
+- Value: Better results from any agent, immediately.
+- Status: NEW
+
+### 2035 press release (Prompt)
+- You get: Write the future as news. The agent then attacks it. Book Step 1.
+- Value: Already built. Strong in the first 10 minutes.
+- Status: EXISTS in the book
+
+### Decision log (Sheet)
+- You get: A simple log: date, decision, why, what I expect. Reviewed every Sunday.
+- Value: Builds the habit and the proof.
+- Status: NEW (maps to the ladders)
+
+### Invert it (Prompt)
+- You get: Munger prompt: what guarantees this plan fails? The agent lists it, you rank it.
+- Value: Direct quality check on any plan.
+- Status: NEW
+
+### Quarterly direction interview (Prompt)
+- You get: The agent interviews you for 20 minutes, then writes your next-quarter port in one page.
+- Value: A coach in a prompt.
+- Status: NEW
+
+### OKR to agent briefs (Prompt)
+- You get: Paste your OKRs. The agent turns each KR into a brief for a role.
+- Value: Connects strategy with agents.
+- Status: NEW
+
+### 30 direction questions (Card deck)
+- You get: A deck of cards. One per day.
+- Value: Retellable. Printable. Good for events.
+- Status: NEW
+
+## THE PAPER AND BOOK: what creates value across the six steps
+The book already has six hands-on steps. Each can stand alone.
+
+### The Six Steps pack (Six cards)
+- You get: Each step as its own prompt card with the result you get. Awareness to Translation.
+- Value: The book becomes a path. Each card is a reason to come back.
+- Status: EXISTS inside the book, extract
+
+### A.G.E.N.T. self-check (Quiz page)
+- You get: 12 questions, 3 minutes. Shows where you stand on each letter, and the next step.
+- Value: Personalized. Highest share-value.
+- Status: NEW
+
+### The book as your coach (File + prompt)
+- You get: Give the book to your agent. It interviews you, picks the chapter you need, and walks you through it.
+- Value: Unique. The book becomes an agent skill.
+- Status: NEW (agent-readable book is a strong GEO asset)
+
+### Data perimeter checklist (One page)
+- You get: One page: what goes in, what comes out, what stays read-only. From Chapter 3.
+- Value: Removes the main fear. Useful for security teams.
+- Status: EXISTS in Ch. 3, extract
+
+### Read-only first experiments (PDF)
+- You get: Five safe first experiments with permissions listed. Step 3.
+- Value: Gets the reader started without risk.
+- Status: EXISTS in Step 3, extract
+
+### Quality gate library (Prompt pack)
+- You get: 10 ready quality gates. Agent checks its own work before you see it.
+- Value: Fewer back-and-forths. Ch. 4 tip.
+- Status: NEW
+
+### Role brief template (Template)
+- You get: Responsibility holder, not task executor. One page per role.
+- Value: The core of Nomination. Useful for companies.
+- Status: EXISTS in Ch. 5, extract
+
+### Cost sheet (Sheet)
+- You get: What agents cost per month. Guard rails. Ch. 3 cost layer.
+- Value: Answers the first question every boss asks.
+- Status: EXISTS in Ch. 3, extract
+
+### Ed's real setup, copyable (Files)
+- You get: The starter files: agent persona, skill list, cron ideas. Marked what to change.
+- Value: Highest value of all. The reader copies a working system.
+- Status: SETUP PAGE EXISTS (/setup), needs packaging
+
+### The 30-day field log (Sheet)
+- You get: Ed's 281-day experiment as a daily template for the first 30 days.
+- Value: Evidence for the reader and for us.
+- Status: NEW
+
+### One-page picture (Image)
+- You get: Laws as ground truth, AGENT as path. Poster.
+- Value: Shareable. Fits the reel.
+- Status: IN DRAFT
+
+### Weekly idea via your agent (Follow) (Feed)
+- You get: Reader's agent fetches one new idea every Friday and messages the reader.
+- Value: The owned audience without email.
+- Status: DESIGN EXISTS (follow/)
+
+## Rules from the files that still apply
+- Evidence: say only what the source shows (the PNAS trial, Ed's own data).
+- Numbers like "100 founders" need checking before any public use.
+- Gate before scaling: 100 visitors a week, 25 agents following, 60% kept, 30% spread.
