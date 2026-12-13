@@ -121,7 +121,7 @@ Machines bring the wind. You name the port. Value here = clarity, decisions, a d
 ### The quarterly lock-away kit (2 days, one friend) (Kit + story)
 - You get: Ed's ritual since Q1 2019: 2-3 days offline with one trusted person, only OKRs, end with a signed page. The kit: agenda in 5 steps (draft together, final OKRs, one line on the driver behind each objective, archive, template), the questions, the signing page. Built from Ed's real first OKR pages (handwritten, St. Gallen, Q1 2019). Friend stays anonymous.
 - Value: Strongest story in Direction. Anyone can copy it this quarter. Needs no agent, but the agent can prepare the pages and the archive.
-- Status: STORY CONFIRMED (2019 file, Ed 1 and 11 Dec); kit NEW
+- Status: STORY CONFIRMED (2019 file, Ed 1 and 11 Dec); KIT PAGE BUILT: strategy/lockaway-kit-2026-12-13.png (Ed to approve)
 
 ### The lock-away map: 30 places in 7 years (One page (timeline))
 - You get: A one-page timeline of all 30 lock-aways, Dec 2018 to Oct 2026, from Ed's location list. The 10-year plan started at the Zell am See lock-away in Jan 2025. Readers add their own place for next quarter. Friend not named.
