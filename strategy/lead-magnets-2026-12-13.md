@@ -118,10 +118,45 @@ Machines bring the wind. You name the port. Value here = clarity, decisions, a d
 - Value: Better results from any agent, immediately.
 - Status: NEW
 
-### The quarterly lock-away (2 days, one friend) (Kit + story)
-- You get: The ritual behind Ed's OKRs: 2-3 days offline with one trusted person, only OKRs, end with a signed page. A one-page kit: agenda, questions, the signing page. Ed has done it every quarter for about eight years (start year to confirm).
-- Value: Strongest story in Direction. Anyone can copy it this quarter. Needs no agent, but the agent can prepare the pages.
-- Status: STORY EXISTS (Ed, 1 and 11 Dec transcripts); kit NEW
+### The quarterly lock-away kit (2 days, one friend) (Kit + story)
+- You get: Ed's ritual since Q1 2019: 2-3 days offline with one trusted person, only OKRs, end with a signed page. The kit: agenda in 5 steps (draft together, final OKRs, one line on the driver behind each objective, archive, template), the questions, the signing page. Built from Ed's real first OKR pages (handwritten, St. Gallen, Q1 2019). Friend stays anonymous.
+- Value: Strongest story in Direction. Anyone can copy it this quarter. Needs no agent, but the agent can prepare the pages and the archive.
+- Status: STORY CONFIRMED (2019 file, Ed 1 and 11 Dec); kit NEW
+
+### The lock-away map: 30 places in 7 years (One page (timeline))
+- You get: A one-page timeline of all 30 lock-aways, Dec 2018 to Oct 2026, from Ed's location list. The 10-year plan started at the Zell am See lock-away in Jan 2025. Readers add their own place for next quarter. Friend not named.
+- Value: Proof of a habit, not a claim. The place is a choice, the rhythm is what counts. Shareable, and readers copy the idea.
+- Status: BUILT: strategy/lock-away-map-2026-12-13.png (Ed to approve before use)
+
+### Seven years of objectives, one page (One page)
+- You get: Ed's own objectives from the 2019 handwritten page to the Q3 2026 deck, side by side: the identity objectives stay (Early Adopter, Global Personality), the key results change. Only Ed's own objectives, no third parties.
+- Value: Shows compounding better than any argument: 'from get a new gadget (2022) to an agent operating system (2026)'. Readers see what a 10-year north star looks like in quarters.
+- Status: DATA EXISTS (decks 2022-2026); Ed OK for his own objectives given 13 Dec
+
+### From gadget to agent OS: the Early Adopter ladder (Template + example)
+- You get: Ed's one objective across 8 years, quarter by quarter: new gadget, data decisions, 5 agent services, Trillion Plan Q1 of 40, OpenClaw operating system. Reader fills the same ladder for their own objective.
+- Value: A concrete example that an objective is a direction and key results are steps. Directly copyable.
+- Status: DATA EXISTS (decks)
+
+### The OKR review page (look back first) (Template + prompt)
+- You get: Every quarter starts with a review of the last one: what worked, what we learned, what we change, then the next OKRs. From Ed's Q4 2025 and Q3 2026 decks: review slide first, then objectives.
+- Value: The step most people skip. Makes OKRs a learning loop. Agent can prefill it from your notes.
+- Status: DATA EXISTS (decks)
+
+### Guiding question per year (Card)
+- You get: One question that steers the year, e.g. Ed's Q2 2024: How can I leverage technology to speed up my progress and impact? Pick yours, test every OKR against it.
+- Value: Simple, quotable, 5 minutes. Good Law 3 magnet.
+- Status: DATA EXISTS (2024 decks)
+
+### OKR Club starter (circle of trusted people) (PDF + prompt)
+- You get: Ed's own brainstorm: start with your own circle, share with trusted parties for accountability, standard OKR format, auto-generated quarter report to share with friends, planned retreats, matching people with similar ambition. A one-page how-to to start a 3-person circle.
+- Value: Turns the lock-away from one pair into a community. Fits Friction Club and Law 3.
+- Status: BRAINSTORM EXISTS (OKR Club doc); product NEW
+
+### OKRs for a team: the leader version (Template + prompt)
+- You get: How Ed sets OKRs for the leaders he supports: foundational OKRs for each, a CFR check-in based on past completed commitments, a Telegram topic per person with the agent tracking. No names.
+- Value: Answers how do I do this with my team. Links to the agent as tracker.
+- Status: DATA EXISTS (okrs/2026-Q4-ed.md); no names
 
 ### 10-year north star to this quarter (Template)
 - You get: One page. North star (2035 press release), then this year, then this quarter, then one number. Example: 100 people in 8 years = 3 per quarter.

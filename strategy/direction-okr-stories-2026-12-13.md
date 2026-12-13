@@ -71,6 +71,10 @@ Source: Ed's quarterly decks 2022 Q1 to 2026 Q3 (context/ed-okr-drive/Others).
 - Drive folder also holds Q1-Q4 working docs and location photos (Berlin, Innsbruck, St. Gallen, Zell, Zollikon, Klosterneuburg: probably the lock-away places, to confirm). Photos and videos were not downloaded.
 - Pendant files before 24 Oct 2026 were searched only by keyword.
 
-## Lock-away places
-Ed (13 Dec): places come from his sheet "okr mk ed location list", NOT from folder names. The sheet is restricted (Google returns 401 for link access, not downloaded). Folder names in Drive "Locations" (unverified, do not publish): St.Gallen 2019 07, Innsbruck 2019 10 and 2020 03, Berlin 2022 07, Zell 2022 10 and 2025 07, Klosterneuburg 2022 12, Zollikon 2023 10 and 2026 10.
-Needed: the sheet as xlsx or csv, or a screenshot.
+## Lock-away places (Ed's location list, saved in context/ed-okr-drive/Locations/location-list.pdf)
+30 lock-aways, Dec 2018 to Oct 2026. First: St. Gallen Dec 2018, the 2019 Q1 OKRs file was written in St. Gallen (to confirm they are the same session).
+- Klosterneuburg 5x, Zell am See 5x, Zollikon 3x, Remote 3x, St. Gallen 2x; one each: Innsbruck, Bregenz, Kufstein, Soca, Zurich, Rome, Berlin, Barcelona, St. Martin (Suedtirol), Santa Caterina, Warsaw, Genoa.
+- Story seeds from the keywords (Ed's words, sheet): Apr 2020 total lockdown on the Buchberg. Oct 2019 both missed the train but were all in. Oct 2023 Zollikon: change, both founding companies in the next months. Dec 2023 radical candor and reflecting the year for the other one. Mar 2024 7 habits, private victory. Oct 2024 Genoa: agents and performance management. Jan 2025 Zell am See: start of the 10-year plan on the Trillion Initiative. Mar 2025 Zollikon: Trillion Initiative start. Jul 2025 Zell am See: AI and agents, what is the real impact already. Oct 2026 Zollikon: market validation and revenue.
+- Do not use: the friend's initials (they are in the sheet name and the map URL), the Warsaw cap-table note (private business detail), "enzo" in Aug 2020.
+- Gaps: no entries for Q1 2019, Q2 to Q4 2024 partly, Q3 and Q4 2025, Q3 2026. Do not claim "every quarter" in public. Say "30 lock-aways in 8 years".
+- Map: lock-away-map-2026-12-13.png (strategy/build_lockaway.py).
