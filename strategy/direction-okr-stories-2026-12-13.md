@@ -70,3 +70,8 @@ Source: Ed's quarterly decks 2022 Q1 to 2026 Q3 (context/ed-okr-drive/Others).
 - Friend: stays anonymous (Ed, 13 Dec). His initials appear in Ed's files, do not use them.
 - Drive folder also holds Q1-Q4 working docs and location photos (Berlin, Innsbruck, St. Gallen, Zell, Zollikon, Klosterneuburg: probably the lock-away places, to confirm). Photos and videos were not downloaded.
 - Pendant files before 24 Oct 2026 were searched only by keyword.
+
+## Lock-away places (Ed, 13 Dec: the Drive folders are the lock-aways)
+Source: folder names in Ed's Drive "Locations" (photos not copied). Friend not named.
+- St. Gallen Jul 2019 (first OKRs file is Q1 2019, also St. Gallen), Innsbruck Oct 2019, Innsbruck Mar 2020, Berlin Jul 2022, Zell Oct 2022, Klosterneuburg Dec 2022, Zollikon Oct 2023, Zell Jul 2025, Zollikon Oct 2026.
+- Ed mentioned one file with all locations ("okr mk ed location list"). The Google export returns not found, so the file is not downloaded. Ask Ed to share it again or export it. Gaps between folders (2021, 2024) may just be missing photos.
