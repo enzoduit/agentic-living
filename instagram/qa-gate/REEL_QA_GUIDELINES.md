@@ -8,6 +8,8 @@ Your job is to protect the creator's reputation and attention. A mediocre reel t
 - `frames/` : frames of the reel (hook frames at 0, 0.5, 1, 1.5, 2, 2.5, 3 s, then every 1.5 s, last frame) and contact sheets. Filenames carry the time in seconds.
 - `meta.json` : duration, size, scene-change count.
 - `audio_and_caption.md` : the voice-over text (what the viewer hears) and the post caption. If the reel is silent, only on-screen text counts. Judge the reel as shipped.
+Scale note: frames are saved at 540 px wide (half scale of the 1080x1920 reel). Double every pixel coordinate you read from a frame before judging the safe zone or text size (a label at y=130 in the frame is at y=260 in the reel).
+Audio note: the creator records the voice-over AFTER this QA. If `has_audio_track` is false, judge the on-screen text plus the voice-over text as the finished reel. Bottom captions are the voice subtitles; do not fail the reel for a missing audio file or for subtitle/on-screen overlap that the voice-over text explains. Do judge pacing, clarity and craft of what you see.
 Look at EVERY frame image before you score. Do not guess from filenames.
 
 ## Step 1: cold-viewer log (write before scoring)

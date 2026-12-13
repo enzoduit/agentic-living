@@ -15,7 +15,7 @@ body{width:1080px;height:1920px;overflow:hidden;position:relative;font-family:G;
 .pr{font-family:M;font-size:64px;line-height:1.35}
 .mn{font-family:M;font-size:44px;letter-spacing:.03em;line-height:1.4}
 .cap{position:absolute;left:0;width:1080px;text-align:center;top:1330px;font-size:100px;font-weight:700;letter-spacing:-.01em;white-space:nowrap}
-.L{left:140px}.R{left:700px}.M{left:110px}.ti2{font-size:170px;font-weight:800;letter-spacing:-.025em;line-height:1}.o{color:#D64E12}.dim{color:#8C877E}.w{color:#FAF8F4}.w.dim{color:#9a958c}"""
+.L{left:140px}.R{left:700px}.M{left:110px}.ti2{font-size:170px;font-weight:800;letter-spacing:-.025em;line-height:1}.ds{font-size:56px;font-weight:500;line-height:1.15;color:#6B665D}.o{color:#D64E12}.dim{color:#8C877E}.w{color:#FAF8F4}.w.dim{color:#9a958c}"""
 JS_COMMON="""
 function ease(x){x=Math.min(1,Math.max(0,x));return x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2}
 function bo(x){x=Math.min(1,Math.max(0,x));var c1=1.7,c3=c1+1;return 1+c3*Math.pow(x-1,3)+c1*Math.pow(x-1,2)}
