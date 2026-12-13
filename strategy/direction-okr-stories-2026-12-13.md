@@ -6,7 +6,9 @@ Rule: nothing here is published without Ed's OK. "CHECK" = needs Ed's confirmati
 - Every quarter Ed and one of his best friends lock themselves away for 2-3 days. Always physical. Only OKRs. They end with a written version signed by the other person.
 - Then CFRs (continuous feedback) weekly or bi-weekly: what holds you back, do we change anything. Things change, and that is fine, as long as it is accountable.
 - Ed: "If you just think of something, you have a probability of achieving it. If you write it down, it grows. If you write it down, share it and sign it, it is way more." (1 Dec 2026)
-- Start year: Ed says "2020, 2019, I think, seven, eight years". CHECK the exact first quarter.
+- Start: CONFIRMED by Ed's Drive file "2019Q1 First ever okrs in stgallen" (4 handwritten pages, St. Gallen, Q1 2019, signed on two pages). Process on page 1: draft with the buddy, final OKRs, short intro per objective (the driver), archive, template.
+- Q1 2019 objectives (handwritten): Academy meets Business, Knowledge Beast, Money Badass, communicating wolf, Fast Learner, Mister Global, Inspire People (thought leader), Encourage people and teams, Entrepreneurial Mindset, Early Adopter. Two of today's six (Early Adopter, Global) already exist in 2019.
+- Local copy: context/ed-okr-drive/ (not in git).
 - Sources: context/meetings/2026-12-01-meeting.json, 2026-12-11-meeting.json.
 
 ## Story 2. A goal that took seven years to show up
@@ -48,10 +50,23 @@ Ed, in his own words, from five recordings in June 2026:
 - "The first company needed a team of ten to deliver reliability and service support. I do that alone now. We are three, which is like 30 people in historical thinking." (18 June)
 - "That is the journey of the last 8 to 10 years." (17 June)
 - Token costs vs people: "We spend more on AI tokens than on the three of us." (16 June)
+- Company: Warrify (Ed, 13 Dec: "my first tech company"). Closing in June 2026.
+- OKR deck Q3 2026 (Ed's review): "from 10 devs to 2 devs to potentially 0 devs. Proof with the ACNUR project of full agent implementation without a dev."
+- OKR decks 2022: Q1 "fund 18 months of Warrify growth plan", Q4 "put team first at Warrify whatever happens", "summary paper on how to get core devs thrilled and happy". Q1 2026: "share the Warrify story in a positive inspiring way of why it is still a huge success".
 - Open: "medium complex product" is Ed's wording today, not in these recordings. CHECK the product, the years, and what the 10 developers built. The recordings say "reliability and service support" and "a few hundred thousand revenue".
 - Sources: context/meetings/2026-06-11-12-17-call-christian-sima-fr-jahresabschluss.json, 2026-06-11-16-02-0602-pm---chrome-meeting-june-11.json, 2026-06-16-12-59-alisa-memic-und-enzo-duit.json, 2026-06-17-13-46-0346-pm---chrome-meeting-june-17.json, 2026-06-18-13-15-philip-enzo-next-steps.json.
 
+## Story 9. Seven years of the same six objectives, different key results
+Source: Ed's quarterly decks 2022 Q1 to 2026 Q3 (context/ed-okr-drive/Others).
+- 2022: Early Adopter ("know, show, use, sell emerging tech"), Global Personality ("connect globally, speak 4 languages"), Entrepreneur, Team Motivator, Inspiring Communicator. Guiding question each year, e.g. Q2 2024 "How can I leverage technology to speed up my progress and impact?"
+- Key results move with the life: 2022 "consume 9h of Spanish content", 2023 "spend min 2 weeks in Spain", 2024 Q2 "top 100 Italian words", 2025 Q4 "3 social events in SF", 2026 Q3 "run a half in Australia".
+- Early Adopter shifts from "get a new gadget and show it" (2022) to "AI fit matrix for my workflows" (2024 Q2) to "test 5 agent-like services" (2024 Q4, "all about agents") to Trillion Plan Q1 of 40 (2025 Q1) to "standardized OpenClaw agent operating system" (2026 Q3). That is the tech-background story in key results.
+- Level 5 Leader appears 2023 Q2 ("set up five-level leadership framework"), by 2026 Q3 "get to 12 leaders".
+- Trillion Plan counter: Q1 of 40 (2.5 %) in 2025 Q1, Q7 of 40 (17.5 %) in 2026 Q3, Q8 in Q4 2026. 40 quarters is the 10 years.
+- Every deck ends with a review of the quarter before. Good template for the book: review, then objectives, then key results.
+
 ## Not found
 - Measure What Matters as a file: no PDF or text in the workspace. Only Ed's references (principles/PRINCIPLES.md, okrs/leaders/CONTEXT.md). I paraphrase Doerr's ideas only as Ed said them (3-7 objectives, key results, CFRs). No book quotes.
-- The friend's name, the first lock-away date, and old OKR sheets from 2019 to 2025: not in the workspace. If Ed has old sheets or photos, they would be the strongest proof.
+- Friend: stays anonymous (Ed, 13 Dec). His initials appear in Ed's files, do not use them.
+- Drive folder also holds Q1-Q4 working docs and location photos (Berlin, Innsbruck, St. Gallen, Zell, Zollikon, Klosterneuburg: probably the lock-away places, to confirm). Photos and videos were not downloaded.
 - Pendant files before 24 Oct 2026 were searched only by keyword.
